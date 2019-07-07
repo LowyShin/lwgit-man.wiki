@@ -1,5 +1,4 @@
-subpage
-
+ [[subpage]] 
 Welcome to the lwgit-man wiki!
 
 우선 루트 디렉토리에서 README.md 라는 이름의 파일을 만들면 그 내용이 첫 페이지에 떠요
